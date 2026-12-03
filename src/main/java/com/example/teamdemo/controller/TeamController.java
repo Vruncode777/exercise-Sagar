@@ -14,8 +14,10 @@ public class TeamController {
     // Member 1: Add the patient endpoint here.
 
     // Member 2: Add the doctor endpoint here.
-
-    // Member 3: Add the appointment endpoint here.
+    // Member 3
+    public String varun() {
+        return "Hello from Varun!";
+    }
 
     // Member 4: Add the billing endpoint here.
 }
