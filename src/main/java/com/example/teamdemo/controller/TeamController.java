@@ -11,11 +11,5 @@ public class TeamController {
         return "Welcome to Team Demo Application";
     }
 
-    // Member 1: Add the patient endpoint here.
-
-    // Member 2: Add the doctor endpoint here.
-
-    // Member 3: Add the appointment endpoint here.
-
-    // Member 4: Add the billing endpoint here.
+    
 }
